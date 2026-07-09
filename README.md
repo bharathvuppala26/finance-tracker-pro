@@ -1,16 +1,70 @@
-# React + Vite
+# 💰 Finance Tracker Pro
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern Finance Tracker built using **React + Vite**.
 
-Currently, two official plugins are available:
+## 📸 Project Preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Finance Tracker](assets/finance-tracker-preview.png)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- 💰 Track Income & Expenses
+- 📊 Live Balance Calculation
+- 🌙 Dark Mode
+- 🥧 Expense Pie Chart
+- 🔍 Search Transactions
+- 🗂 Filter Transactions
+- ✏️ Edit Transactions
+- 🗑 Delete Transactions
+- 📱 Responsive Design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 🛠 Tech Stack
+
+- React
+- JavaScript
+- Vite
+- CSS3
+
+---
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/bharathvuppala26/finance-tracker-pro.git
+
+cd finance-tracker-pro
+
+npm install
+
+npm run dev
+```
+
+---
+
+## 📂 Project Structure
+
+```
+finance-tracker-pro
+│
+├── assets
+├── public
+├── src
+│   ├── components
+│   ├── styles
+│   ├── utils
+│   └── assets
+├── package.json
+└── README.md
+```
+
+---
+
+## 👨‍💻 Author
+
+**Bharath Varma**
+
+GitHub: https://github.com/bharathvuppala26
