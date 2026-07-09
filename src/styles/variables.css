@@ -1,0 +1,30 @@
+:root {
+
+  /* Primary Colors */
+  --primary: #6c63ff;
+  --primary-dark: #574bdb;
+
+  /* Status Colors */
+  --success: #22c55e;
+  --danger: #ef4444;
+
+  /* Background */
+  --background: #eef2ff;
+  --card-bg: #ffffff;
+
+  /* Text */
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+
+  /* Borders */
+  --border-color: #dbe3f0;
+
+  /* Shadow */
+  --shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+  /* Radius */
+  --radius: 18px;
+
+  /* Transition */
+  --transition: .3s ease;
+}
